@@ -17,5 +17,5 @@
 - window size: 2048 
 - num input features (embedding dim): 100
 - batch size: 16
-- created by: [Netron](https://lutzroeder.github.io/netron/)
+- created with: [Netron](https://lutzroeder.github.io/netron/)
 ![](https://github.com/Fuxxel/transformer_on_crossbar/blob/master/visualization/transformer_model.onnx.svg)
