@@ -12,9 +12,9 @@
 |                |      3     |       -       | 78,8% / 94,2% | 53,5% / 80,9% |       -       |
 
 ## Visualization
-- num_encoder_layers:1 
-- encoder_number_of_heads:1 
-- window_size:2048 
-- num_input_features:100
-- batch_size:16
+- num encoder layers: 1 
+- encoder number of heads: 1 
+- window size: 2048 
+- num input features (embedding dim): 100
+- batch size: 16
 ![](https://github.com/Fuxxel/transformer_on_crossbar/blob/master/visualization/transformer_model.onnx.svg)
