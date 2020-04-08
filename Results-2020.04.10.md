@@ -1,3 +1,6 @@
+- embedding dim 100
+- num epochs 500
+- window size 2048
 ### Window based / Sample based accuracy
 |                |  |               |               |               |               |
 |:--------------:|:----------:|:-------------:|:-------------:|:-------------:|:-------------:|
