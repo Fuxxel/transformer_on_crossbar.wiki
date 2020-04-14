@@ -16,6 +16,7 @@
 - encoder number of heads: 1 
 - window size: 2048 
 - num input features (embedding dim): 100
+- encoder feedforward dimension: 1024
 - batch size: 16
 - created with: [Netron](https://lutzroeder.github.io/netron/)
 ![](https://github.com/Fuxxel/transformer_on_crossbar/blob/master/visualization/transformer_model.onnx.svg)
